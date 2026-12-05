@@ -1,25 +1,25 @@
 class WorkloopFixtureWorker < Formula
   desc "deterministic fixture Worker for taisan contract tests"
   homepage "https://github.com/ttbc-dev/taisan"
-  version "0.3.0"
+  version "0.4.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ttbc-dev/taisan/releases/download/v0.3.0/workloop-fixture-worker-aarch64-apple-darwin.tar.xz"
-      sha256 "563182b40658fdb66e070c28f0852efbe3c0819bab8246047abf034bd8f9a32f"
+      url "https://github.com/ttbc-dev/taisan/releases/download/v0.4.0/workloop-fixture-worker-aarch64-apple-darwin.tar.xz"
+      sha256 "7066440850fd1716cbd94615bffc2dc0a14c704db78ff42000dd6b1e873f79a5"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ttbc-dev/taisan/releases/download/v0.3.0/workloop-fixture-worker-x86_64-apple-darwin.tar.xz"
-      sha256 "4531202b1b20f18c6b1f7ff4e5a3a38552b781cde452b3166e1b3cbc89f4c1cb"
+      url "https://github.com/ttbc-dev/taisan/releases/download/v0.4.0/workloop-fixture-worker-x86_64-apple-darwin.tar.xz"
+      sha256 "084d74292d672775dd6ca784d53525165fff3ac6b6a15482b91a6b361c33ee40"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ttbc-dev/taisan/releases/download/v0.3.0/workloop-fixture-worker-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "cf4aad3707deca8ae462bd62605072662d09560e99ea5a705ef12e1ab0193625"
+      url "https://github.com/ttbc-dev/taisan/releases/download/v0.4.0/workloop-fixture-worker-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "4cbc1874ba59c508bb6f9bd96b917c976e125fb124a352ad2b795378090fbb82"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ttbc-dev/taisan/releases/download/v0.3.0/workloop-fixture-worker-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "a66010af9c27315072b2b74190c220a64dbb7f36fd7ed38253f524e88dbf887b"
+      url "https://github.com/ttbc-dev/taisan/releases/download/v0.4.0/workloop-fixture-worker-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "0d13f60abe0cce9d022301460d6a59a3a74693629a9c488e8c7a89b276c52dab"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
