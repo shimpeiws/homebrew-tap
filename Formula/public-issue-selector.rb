@@ -1,25 +1,25 @@
 class PublicIssueSelector < Formula
   desc "public-issue-selector — taisan reference Selector adapter"
   homepage "https://github.com/ttbc-dev/taisan"
-  version "0.3.0"
+  version "0.4.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ttbc-dev/taisan/releases/download/v0.3.0/workloop-selector-aarch64-apple-darwin.tar.xz"
-      sha256 "184e942f2e3beaf149ecc9a09a371f5b9bd075b8213dc7318bffe054983fa7b8"
+      url "https://github.com/ttbc-dev/taisan/releases/download/v0.4.0/workloop-selector-aarch64-apple-darwin.tar.xz"
+      sha256 "02541f1d1be61e758ee53bbcf2c1f4fa48456aab2dad8f6965d2f1ba5bc25b29"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ttbc-dev/taisan/releases/download/v0.3.0/workloop-selector-x86_64-apple-darwin.tar.xz"
-      sha256 "e182893855c0431c656680e5a5ab3bbe2727faa5c5773defeb736d8aad54ea6e"
+      url "https://github.com/ttbc-dev/taisan/releases/download/v0.4.0/workloop-selector-x86_64-apple-darwin.tar.xz"
+      sha256 "ef622b636675e829bc609ce61a0d14b977633d1523a497b15bb4f905896da9d1"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ttbc-dev/taisan/releases/download/v0.3.0/workloop-selector-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "3116fede992b0f0e661d0327516e2d0dce7fbb6064b9bb96ef90c79a7e6db762"
+      url "https://github.com/ttbc-dev/taisan/releases/download/v0.4.0/workloop-selector-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "dee80a6f9bceb66cac74c8e0b757053c5f22ec89739252ea9948d98265d7cab7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ttbc-dev/taisan/releases/download/v0.3.0/workloop-selector-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "99dd8d021e11ef2071ea39c5c6eca6830c869dd6e70062ff2da4620303fd00a2"
+      url "https://github.com/ttbc-dev/taisan/releases/download/v0.4.0/workloop-selector-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "81b490dc5fc392226bf5e56226fe693d391796652654499ecc3c2fd6f64dde1c"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
