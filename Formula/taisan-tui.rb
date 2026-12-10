@@ -1,25 +1,25 @@
 class TaisanTui < Formula
   desc "taisan management console"
   homepage "https://github.com/ttbc-dev/taisan"
-  version "0.4.0"
+  version "0.4.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ttbc-dev/taisan/releases/download/v0.4.0/workloop-tui-aarch64-apple-darwin.tar.xz"
-      sha256 "0e8ed9ea3d437e8fb4dfad8638ff83af4679ec80b2f7ddd4a32e1e918560d42f"
+      url "https://github.com/ttbc-dev/taisan/releases/download/v0.4.1/workloop-tui-aarch64-apple-darwin.tar.xz"
+      sha256 "a747652e1b57612cfead24d459972a5602b6bc6805fe5e9d3b410552e8dbc8ef"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ttbc-dev/taisan/releases/download/v0.4.0/workloop-tui-x86_64-apple-darwin.tar.xz"
-      sha256 "07ef7ff1f5424d4675a4d6df8c0c70989b187e0cd755ab64b90e2c1460445144"
+      url "https://github.com/ttbc-dev/taisan/releases/download/v0.4.1/workloop-tui-x86_64-apple-darwin.tar.xz"
+      sha256 "7ae2397ad0e168d4190a73006fa8f40a5b6511e10910abfdc0edae7d04688bec"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ttbc-dev/taisan/releases/download/v0.4.0/workloop-tui-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "e713178643164b4e4d424c98310e4da4e2a03ba5dec65a6d95124d6f304c3b44"
+      url "https://github.com/ttbc-dev/taisan/releases/download/v0.4.1/workloop-tui-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "8c7fbbf0b56920ddc2ae30615c4a04fb439cd8bd6994d4644ed6c1f9b67d5bf1"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ttbc-dev/taisan/releases/download/v0.4.0/workloop-tui-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "a4f403ef51d85e7ee238fa8f98d23ef7152fa3fd0bb7b98f3c23b2d376beef42"
+      url "https://github.com/ttbc-dev/taisan/releases/download/v0.4.1/workloop-tui-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "db324e470be45c605649c5e424b4763f6e9b152d9e31fd961417e7260f5e3a83"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
