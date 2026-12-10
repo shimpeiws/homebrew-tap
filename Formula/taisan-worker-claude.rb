@@ -1,25 +1,25 @@
 class TaisanWorkerClaude < Formula
   desc "taisan-worker-claude — taisan reference Worker adapter"
   homepage "https://github.com/ttbc-dev/taisan"
-  version "0.4.0"
+  version "0.4.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/ttbc-dev/taisan/releases/download/v0.4.0/taisan-worker-claude-aarch64-apple-darwin.tar.xz"
-      sha256 "22ee10f4d553426ad2e944ead64fd7e3aa1e02dd5aa68c034193bf76f1281907"
+      url "https://github.com/ttbc-dev/taisan/releases/download/v0.4.1/taisan-worker-claude-aarch64-apple-darwin.tar.xz"
+      sha256 "93c9d3f15f1ed5ef7223f5379129620100dfac99eb7fdd8d438a5b130ca7023c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ttbc-dev/taisan/releases/download/v0.4.0/taisan-worker-claude-x86_64-apple-darwin.tar.xz"
-      sha256 "2d13e29f6ae1e232f95e257ae46a92a330cdc224ab629fa6f608b1c41929b62f"
+      url "https://github.com/ttbc-dev/taisan/releases/download/v0.4.1/taisan-worker-claude-x86_64-apple-darwin.tar.xz"
+      sha256 "89edb6050e0a5b0db7e3ccf2def9c2b2bb3a878c9efe41b02246727d1df735fa"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/ttbc-dev/taisan/releases/download/v0.4.0/taisan-worker-claude-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "e497a8d146a6bb99b227b85977d8574ddf80af8998dd6a3fd8ac9485907d7d23"
+      url "https://github.com/ttbc-dev/taisan/releases/download/v0.4.1/taisan-worker-claude-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "fd102ed35ab26a41faf024055dfd4ea986232721647e5823190ba3cb9fc3619c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/ttbc-dev/taisan/releases/download/v0.4.0/taisan-worker-claude-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "68becb9cc96c4851e9348d851b9c0bc5bec38396ecdb1e14eaca2cb398b36851"
+      url "https://github.com/ttbc-dev/taisan/releases/download/v0.4.1/taisan-worker-claude-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "d31e48f6ea7897b2d3668f1be1a2987e6a5dc126f00daf4e4f1bd27e44f5bcd9"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
